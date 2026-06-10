@@ -10,7 +10,8 @@ The objective of this project is to identify distinct customer groups, understan
 
 ## Dashboard Preview
 
-![Dashboard Preview](Customer Segmentation Dashboard.jpg)
+<img width="2075" height="1200" alt="Customer Segmentation Dashboard" src="https://github.com/user-attachments/assets/4070c0b3-da31-461e-83b6-bc11597cc3bf" />
+
 
 ---
 
